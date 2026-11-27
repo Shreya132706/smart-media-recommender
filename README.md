@@ -1,104 +1,108 @@
-# 🎬 Smart Media Recommender System
+# 🎬 Smart Media Recommender
 
-## 📌 Project Overview
+A web-based movie recommendation application that uses graph algorithms to explore relationships between movies and suggest related movies through visual graph representation.
 
-The Smart Media Recommender is a C++-based recommendation system that suggests related movies, books, and songs using graph-based relationships.
+## 📌 About the Project
 
-The project uses fundamental graph algorithms to explore connections between different media items and recommend related content based on their relationships.
+Smart Media Recommender is a web application designed to provide movie recommendations using graph-based relationships. It combines web development with Data Structures and Algorithms (DSA) to represent connections between movies and explore related movie recommendations.
 
-## 🎯 Objectives
-
-- Develop a recommendation system using Graph Data Structures.
-- Explore relationships between different media items.
-- Implement graph traversal algorithms for discovering related content.
-- Apply shortest-path algorithms to identify connections between media items.
+The application uses graph traversal and shortest-path algorithms to analyze movie relationships and display them visually.
 
 ## ✨ Features
 
-- Recommends related movies, books, and songs.
-- Uses graph-based relationships between media items.
-- Explores media connections using BFS and DFS.
-- Finds shortest paths between related media nodes using Dijkstra's algorithm.
-- Supports recommendation visualization.
+- **Movie Recommendations:** Suggests related movies based on graph connections.
+- **Graph Visualization:** Provides a visual representation of relationships between movies.
+- **BFS Traversal:** Explores connected movie nodes using Breadth-First Search.
+- **DFS Traversal:** Explores movie relationships using Depth-First Search.
+- **Shortest Path:** Uses Dijkstra's algorithm to find the shortest path between connected movie nodes.
+- **Interactive Web Interface:** Provides a user-friendly interface for exploring movie relationships.
 
 ## 🛠️ Technologies Used
 
-- **Programming Language:** C++
-- **Core Concepts:** Data Structures and Algorithms
-- **Data Structure:** Graphs
-- **Algorithms:**
-  - Breadth-First Search (BFS)
-  - Depth-First Search (DFS)
-  - Dijkstra's Shortest Path Algorithm
+### Frontend
+- HTML
+- CSS
+- JavaScript
 
-## ⚙️ Algorithms Implemented
+### Backend
+- Node.js
+- Express.js
 
-### 1. Breadth-First Search (BFS)
-Explores graph nodes level by level to discover related media items.
+### Core Concepts
+- Data Structures and Algorithms
+- Graph Data Structure
+- Breadth-First Search (BFS)
+- Depth-First Search (DFS)
+- Dijkstra's Shortest Path Algorithm
+- Graph Visualization
 
-### 2. Depth-First Search (DFS)
-Explores connections deeply before backtracking to discover related media content.
+## 📂 Project Structure
 
-### 3. Dijkstra's Algorithm
-Finds the shortest or minimum-cost paths between related media nodes.
+```text
+Smart-Media-Recommender/
+│
+├── frontend/
+│   ├── HTML files
+│   ├── CSS files
+│   └── JavaScript files
+│
+├── backend/
+│   ├── Server files
+│   └── Backend logic
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-## 💻 Programming Language
+## ⚙️ Installation and Setup
 
-C++
+### 1. Clone the Repository
 
-## 🚀 Getting Started
+```bash
+git clone https://github.com/Shreya132706/smart-media-recommender.git
+```
 
-### Prerequisites
+### 2. Navigate to the Project Directory
 
-- C++ Compiler (GCC / G++)
-- Visual Studio Code or any C++ IDE
+```bash
+cd smart-media-recommender
+```
 
-### Installation
+### 3. Install Dependencies
 
-1. Clone this repository:
+```bash
+npm install
+```
 
-   ```bash
-   git clone https://github.com/Shreya132706/smart-media-recommender.git
-   ```
+### 4. Start the Application
 
-2. Navigate to the project directory:
+Navigate to the backend directory and start the server using the appropriate start command defined in its `package.json`.
 
-   ```bash
-   cd smart-media-recommender
-   ```
+Open the frontend in your browser according to your project's configuration.
 
-3. Compile the project using G++ (replace `main.cpp` with your actual source filename if different):
+## 🧠 Algorithms Implemented
 
-   ```bash
-   g++ main.cpp -o recommender
-   ```
+| Algorithm | Purpose |
+|---|---|
+| BFS | Explores connected movie nodes level by level. |
+| DFS | Explores movie connections by traversing deeper into the graph. |
+| Dijkstra's Algorithm | Finds the shortest path between movie nodes. |
 
-4. Run the executable:
+## 🎯 Project Objectives
 
-   **Windows:**
-   ```bash
-   recommender.exe
-   ```
+- Apply graph data structures to a real-world recommendation problem.
+- Implement graph traversal and shortest-path algorithms.
+- Understand relationships between different movie nodes.
+- Combine frontend and backend technologies to build a functional web application.
+- Visualize graph-based connections interactively.
 
-   **Linux / macOS:**
-   ```bash
-   ./recommender
-   ```
+## 🚀 Future Enhancements
 
-## 📚 Learning Outcomes
-
-- Practical implementation of graph data structures.
-- Understanding BFS and DFS graph traversal techniques.
-- Applying Dijkstra's shortest-path algorithm.
-- Understanding how graph relationships can be used in recommendation systems.
-- Improving problem-solving and algorithmic thinking skills.
-
-## 🔮 Future Enhancements
-
-- Develop a graphical user interface.
-- Integrate a larger media dataset.
-- Introduce personalized recommendations based on user preferences.
-- Explore advanced recommendation algorithms.
+- Integrate a movie database API.
+- Add personalized recommendations based on user preferences.
+- Include movie ratings and genre-based filtering.
+- Improve graph visualization and recommendation accuracy.
 
 ## 👩‍💻 Author
 
@@ -107,6 +111,3 @@ C++
 Computer Engineering Student
 
 GitHub: [Shreya132706](https://github.com/Shreya132706)
-
----
-⭐ If you find this project interesting, consider giving this repository a star!
